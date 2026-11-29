@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 3294,
-    "timeDay": 2807,
-    "timeWeek": 3488,
-    "timeMonth": 3224,
-    "timeYear": 2899,
+    "time": 3295,
+    "timeDay": 3349,
+    "timeWeek": 3366,
+    "timeMonth": 3237,
+    "timeYear": 2901,
     "dailyMinutesDown": {
       "2026-08-14": 163
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 155,
-    "timeDay": 179,
-    "timeWeek": 138,
-    "timeMonth": 159,
+    "timeDay": 112,
+    "timeWeek": 146,
+    "timeMonth": 156,
     "timeYear": 153,
     "dailyMinutesDown": {
       "2025-12-24": 29
@@ -68,10 +68,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 253,
-    "timeDay": 529,
-    "timeWeek": 299,
-    "timeMonth": 313,
+    "time": 252,
+    "timeDay": 130,
+    "timeWeek": 306,
+    "timeMonth": 296,
     "timeYear": 254,
     "dailyMinutesDown": {
       "2025-11-30": 22,
@@ -85,7 +85,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/academy.dilo.id.ico",
     "slug": "di-lo-game-academy",
     "status": "down",
-    "uptime": "22.34%",
+    "uptime": "22.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -96,7 +96,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 340,
+      "2026-11-29": 288,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -459,8 +460,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   }
 ]
